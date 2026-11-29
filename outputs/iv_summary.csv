@@ -1,0 +1,14 @@
+variable,IV,kept,reason
+DEBTINC,1.8054,yes,IV >= 0.02 and in final model
+DELINQ,0.5532,yes,IV >= 0.02 and in final model
+DEROG,0.391,yes,IV >= 0.02 and in final model
+VALUE,0.3827,yes,IV >= 0.02 and in final model
+CLAGE,0.2188,yes,IV >= 0.02 and in final model
+JOB,0.1305,yes,IV >= 0.02 and in final model
+NINQ,0.113,no,"dropped in model (p-value > 0.05): coef = 0.271, p-value = 0.085"
+LOAN,0.1048,no,"dropped in model (p-value > 0.05): coef = 0.242, p-value = 0.137"
+CLTV,0.0781,no,excluded (business logic): highest loan-to-value group has the lowest bad rate
+MORTDUE,0.0646,no,"dropped in model (p-value > 0.05): coef = 0.129, p-value = 0.571"
+YOJ,0.0553,no,excluded (business logic): bad rate zig-zags across bins
+CLNO,0.036,no,excluded (business logic): bad rate zig-zags across bins
+REASON,0.0111,no,IV < 0.02 (too weak)
